@@ -25,7 +25,7 @@ Esta función es necesaria para utilizar el módulo de derivar que viene por def
 
 `return(didt)`           
 
-##Principal
+## Principal
 El código prinicpal para el desarrollo de un circuito RC es el siguiente, además de la generación de su gráfica.
                      `original = np.arange(0,Ls, dt)`
                      `xoriginal = odeint(modeloLR, i0, original,args=(L1, R1, V1))`
