@@ -1,4 +1,5 @@
 El código se generó mediante WxBuilder, por cuestiones de tiempo, sin embargo es agradable a la vista. 
+
 def __init__( self, parent ):
 		wx.Frame.__init__ ( self, parent, id = wx.ID_ANY, title = u"Circuitos LR y RC", pos = wx.DefaultPosition, size = wx.Size( 637,664 ), style = wx.DEFAULT_FRAME_STYLE|wx.TAB_TRAVERSAL )
 		
