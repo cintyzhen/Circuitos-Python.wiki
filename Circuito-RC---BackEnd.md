@@ -4,16 +4,22 @@ Un circuito RC es un circuito eléctrico compuesto de resistencias y condensador
 
 ## Variables
 Para el circuito RC se le va a pedir al usuario que ingrese los valores de los componentes del circuito, además de los parámetros que va a seguir el circuito. Para ello se utilizaron los siguientes código:
-Valor de la Resistenciai
+
+Valor de la Resistencia
                 `R1 = float(self.textbox8.GetValue())*1000`
+
 Valor de la Capacitancia
                 `C1 = float(self.textbox9.GetValue())/1000000`
+
 Valor del Voltaje 
                 `V1 = float(self.textbox10.GetValue())`
+
 Valor del voltaje evaluado en cero
                 `vc0 = float(self.textbox11.GetValue())`
+
 Cambio del tiempo
                 `dt = float(self.textbox13.GetValue())`
+
 Límite superior de la gráfica
                 `Ls = float(self.textbox14.GetValue())/1000`
 
