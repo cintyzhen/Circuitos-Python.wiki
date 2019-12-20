@@ -36,3 +36,6 @@ Sin embargo para las versiones que no traigan instaladas pip, son casi obsoletas
 
 ### Linux
 Si su distribución de Linux vino con Python ya instalado, debería poder instalar PIP usando el administrador de paquetes de su sistema. Esto es preferible ya que las versiones de Python instaladas en el sistema no funcionan muy bien con el script get-pip.py utilizado en Windows y Mac.
+
+# Nota
+Es importante destacar que la información presentada se obtuvo de [Tecno Nucleos](https://tecnonucleous.com/2018/01/28/como-instalar-pip-para-python-en-windows-mac-y-linux/). Para mayor información visite el enlace presentado.
