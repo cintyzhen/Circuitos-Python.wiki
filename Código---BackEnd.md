@@ -16,6 +16,7 @@ Para el circuito RL se le va a pedir al usuario que ingrese los valores de los c
 `Ls = float(self.textbox7.GetValue())/1000` Ingresar el límite superior de la gráfica
 ##  Función de Derivada
 Esta función es necesaria para utilizar el módulo de derivar que viene por defecto con la librería NumPy. Para desarrollar esta función requiere de una serie de parámetros como lo es el voltaje, la resistencia, el tiempo, la corriente, y el inductor.
+
 `def modeloLR(i,t, L, R, V):`
 
 `didt = (V-R*i)/L`
@@ -27,7 +28,7 @@ El código prinicpal para el desarrollo de un circuito RC es el siguiente, adem�
                      `original = np.arange(0,Ls, dt)`
                      `xoriginal = odeint(modeloLR, i0, original,args=(L1, R1, V1))`
                      `matplotlib.pyplot.figure()`
-                     `matplotlib.pyplot.plot(original,xoriginal) 
+                     `matplotlib.pyplot.plot(original,xoriginal)` 
                      `matplotlib.pyplot.title('Comportamiento de Corriente en Circuito LR')`
                      `matplotlib.pyplot.legend(['Comportamiento de la corriente'])`
                      `matplotlib.pyplot.ylabel('i')`
@@ -35,8 +36,7 @@ El código prinicpal para el desarrollo de un circuito RC es el siguiente, adem�
                      `matplotlib.pyplot.show()`
                 
 ## Atrapar Errores posibles
-
-`if (L1 <=0):`
+                `if (L1 <=0):`
                 `wx.MessageBox("L debe ser mayor a 0","Error")`
                 `elif(R1<=0):`
                     `wx.MessageBox("R debe ser mayor 0","Error")`
