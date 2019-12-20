@@ -24,9 +24,9 @@ Esta función es necesaria para utilizar el módulo de derivar que viene por def
 
 ##Principal
 El código prinicpal para el desarrollo de un circuito RC es el siguiente, además de la generación de su gráfica
-                   >  `original = np.arange(0,Ls, dt)`
+                     `original = np.arange(0,Ls, dt)`
                      `xoriginal = odeint(modeloLR, i0, original,args=(L1, R1, V1))`
-                     `#matplotlib.pyplot.figure()`
+                     `matplotlib.pyplot.figure()`
                      `matplotlib.pyplot.plot(original,xoriginal) 
                      `matplotlib.pyplot.title('Comportamiento de Corriente en Circuito LR')`
                      `matplotlib.pyplot.legend(['Comportamiento de la corriente'])`
