@@ -1,9 +1,9 @@
-Python permite utilizar o instalar librerías o módulos de terceros para evitar tener que realizar todo el procedimiento cada que se va a realizar un proyecto nuevo. Su nombre correcto es PyPI acrónimo de Python Package Index, este permite descargar, instalar y administrar paquetes de forma fácil y rápida.
+Python permite utilizar o instalar librerías o módulos de terceros para evitar tener que realizar todo el procedimiento cada que se va a realizar un proyecto nuevo. Su nombre correcto es PyPI acrónimo de Python Package Index, este permite descargar, instalar y administrar paquetes de forma fácil y rápida. Para el desarrollo de este proyecto se va a utilizar de gran manera el comando de pip para instalar y actualizar las librerías.
 
-# Instalación de Pip
+# Instalación y verificación de PIP
 Las versiones posteriores a Python 2.7.9 vienen con Pip instalado. Sin embargo si está utilizando una versión anterior de python se deben de seguir una serie de pasos para poder utilizar esta herramienta.
 
-## Revisar la versión del Python
+## 1. Revisar la versión del Python
 Para poder utilizar pip, es necesario tener el python instalado correctamente. Si obtiene una version entonces quiere decir que Python está listo para funcionar.
 ### Windows
 Para ello entre a la consola mediante el atajo de teclas de "windows + x" y luego seleccionar la opción de Sistema. Y posteriormente utilizar el comando
@@ -21,14 +21,18 @@ Posteriormente se escribe el siguiente comando
 Para los usuarios de Python 3.x puede que sea necesario escribir el siguiente comando
 `python3 --version`
 
-##Cómo instalar PIP en Windows
+## 2. Instalar Pip
+
+### Windows
 Las siguientes instrucciones deberían funcionar en Windows 7, Windows 8.1 y Windows 10:
+1. Descargue el script del instalador [get-pip.py](https://bootstrap.pypa.io/get-pip.py). Si estás en Python 3.2, necesitarás esta versión de [get-pip.py](https://bootstrap.pypa.io/3.2/get-pip.py). De cualquier manera, haga clic derecho en el enlace y seleccione Guardar como y guárdelo en cualquier carpeta de la computadora.
+2. Abra el símbolo del sistema y navegue hasta el archivo get-pip.py.
+3. Ejecute el siguiente comando: `python get-pip.py`
 
-1. Descargue el script del instalador get-pip.py. 
-1. 
-Si estás en Python 3.2, necesitarás esta versión de get-pip.py. De cualquier manera, haga clic derecho en el enlace y seleccione Guardar como y guárdelo en cualquier carpeta del pc, como su carpeta de Descargas.
+### MAC
+Para instalar python en las MAC utilice el siguiente comando en la terminal del python.
+`sudo easy_install pip`
+Sin embargo para las versiones que no traigan instaladas pip, son casi obsoletas para este sistema operativo por lo tanto se exorta a actualizar la versión del python.
 
-Abra el símbolo del sistema y navegue hasta el archivo get-pip.py.
-
-Ejecute el siguiente comando: python get-pip.py
-
+### Linux
+Si su distribución de Linux vino con Python ya instalado, debería poder instalar PIP usando el administrador de paquetes de su sistema. Esto es preferible ya que las versiones de Python instaladas en el sistema no funcionan muy bien con el script get-pip.py utilizado en Windows y Mac.
