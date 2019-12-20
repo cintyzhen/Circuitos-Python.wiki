@@ -1,0 +1,1 @@
+Bienvenido, este proyecto fue desarrollado para la presentación final de la materia de tópicos especiales I. Con énfasis en Python Científico.
